@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tryonedigitallabsind.github.io/tryone-devbox/sitemap.xml

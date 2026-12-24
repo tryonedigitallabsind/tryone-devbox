@@ -1,0 +1,9 @@
+ErrorDocument 404 /404.html
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "no-referrer"
+  Header set Content-Security-Policy "frame-ancestors 'none'"
+  <FilesMatch "sw\.js$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

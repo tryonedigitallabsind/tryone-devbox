@@ -1,0 +1,4 @@
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-Y3abc93T88d/uCkSW9LNIEEGRqXeLQ8vt+k9ZDcBB/Q='; style-src 'self' 'sha256-w+dS5606f4JGb3OqtjVzwMkYvppafzXc75T3Z47sCgM='; img-src 'self' data: blob:; worker-src 'self' blob:; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer

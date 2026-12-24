@@ -1,0 +1,17 @@
+{
+  "name": "tryone-devbox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Every Developer's Toolbox — free, private, browser-based developer tools.",
+  "license": "MIT",
+  "author": "Tryone Digital Labs",
+  "repository": { "type": "git", "url": "git+https://github.com/tryonedigitallabsind/tryone-devbox.git" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "test:e2e": "node tests/e2e/run.js"
+  },
+  "devDependencies": { "playwright": "^1.55.0" }
+}

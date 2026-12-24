@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/about.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/privacy.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/json/json-formatter.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/json/json-validator.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/json/json-minifier.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/json/json-to-csv.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/json/json-tree.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/encoding/base64.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/encoding/url-encoder.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/encoding/html-entities.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/encoding/jwt-decoder.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/encoding/unicode-converter.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/generators/uuid-generator.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/generators/password-generator.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/generators/qr-generator.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/generators/hash-generator.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/generators/random-number.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/text/word-counter.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/text/case-converter.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/text/text-diff.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/text/lorem-ipsum.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/text/markdown-editor.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/developer/regex-tester.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/developer/timestamp-converter.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/developer/css-formatter.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/developer/sql-formatter.html</loc></url>
+  <url><loc>https://tryonedigitallabsind.github.io/tryone-devbox/tools/developer/xml-formatter.html</loc></url>
+</urlset>
